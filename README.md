@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/portfolio-reference-banner.svg" width="100%" alt="Akshara — animated neon developer portfolio" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/tree/main/portfolio" title="Open the complete portfolio source code">
+    <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/portfolio-reference-banner.svg" width="100%" alt="Akshara — open portfolio source code" />
+  </a>
+  <br/>
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/tree/main/portfolio">↗ VIEW THE COMPLETE PORTFOLIO CODE (HTML · CSS · JAVASCRIPT)</a>
 </p>
 
 <div align="center">
@@ -7,7 +11,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=700&color=E879F9&center=true&vCenter=true&width=820&lines=I+build+things+that+think%2C+protect+%26+scale.;Security+%C3%97+systems+%C3%97+AI.;Curiosity+is+the+most+important+dependency.)](https://git.io/typing-svg)
 
 <img src="https://komarev.com/ghpvc/?username=akshhwhatnow&label=CURIOUS+VISITORS&color=a855f7&style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/github/followers/akshhwhatnow?style=for-the-badge&color=ec4899&labelColor=0d1117&logo=github&label=BUILDER+SQUAD" />
+<a href="https://github.com/akshhwhatnow?tab=followers" title="See everyone who follows me"><img src="https://img.shields.io/github/followers/akshhwhatnow?style=for-the-badge&color=ec4899&labelColor=0d1117&logo=github&label=BUILDER+SQUAD" /></a>
 <img src="https://img.shields.io/badge/TRANSMITTING_FROM-BENGALURU%2C_IN-22d3ee?style=for-the-badge&labelColor=0d1117" />
 
 </div>
@@ -129,18 +133,18 @@
 </p>
 
 <h2 align="center">✦ THE INVENTORY SCREEN ✦</h2>
-<p align="center"><i>Not a skill list. Just the stuff I keep reaching for.</i></p>
+<p align="center"><i>Not a skill list. Just the stuff I keep reaching for. Hover over an icon to see its name.</i></p>
 
 <div align="center">
 
 | 🪄 THE SPELLBOOK | 🧩 THE BUILDING BLOCKS |
 |:---:|:---:|
-| ![](https://skillicons.dev/icons?i=py,go,js,c,cpp&theme=dark&perline=5) | ![](https://skillicons.dev/icons?i=react,nextjs,fastapi,nodejs,tailwind&theme=dark&perline=5) |
+| <img src="https://skillicons.dev/icons?i=py&theme=dark" height="42" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=go&theme=dark" height="42" alt="Go" title="Go" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" height="42" alt="JavaScript" title="JavaScript" /> <img src="https://skillicons.dev/icons?i=c&theme=dark" height="42" alt="C" title="C" /> <img src="https://skillicons.dev/icons?i=cpp&theme=dark" height="42" alt="C++" title="C++" /> | <img src="https://skillicons.dev/icons?i=react&theme=dark" height="42" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" height="42" alt="Next.js" title="Next.js" /> <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" height="42" alt="FastAPI" title="FastAPI" /> <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="42" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" height="42" alt="Tailwind CSS" title="Tailwind CSS" /> |
 | **Languages I summon** | **Things I make with them** |
 
 | 🧰 THE WORKSHOP | 🛰️ THE CONTROL ROOM |
 |:---:|:---:|
-| ![](https://skillicons.dev/icons?i=postgres,mysql,docker,git,figma&theme=dark&perline=5) | ![](https://skillicons.dev/icons?i=github,githubactions,prometheus,grafana,linux&theme=dark&perline=5) |
+| <img src="https://skillicons.dev/icons?i=postgres&theme=dark" height="42" alt="PostgreSQL" title="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="42" alt="MySQL" title="MySQL" /> <img src="https://skillicons.dev/icons?i=docker&theme=dark" height="42" alt="Docker" title="Docker" /> <img src="https://skillicons.dev/icons?i=git&theme=dark" height="42" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=figma&theme=dark" height="42" alt="Figma" title="Figma" /> | <img src="https://skillicons.dev/icons?i=github&theme=dark" height="42" alt="GitHub" title="GitHub" /> <img src="https://skillicons.dev/icons?i=githubactions&theme=dark" height="42" alt="GitHub Actions" title="GitHub Actions" /> <img src="https://skillicons.dev/icons?i=prometheus&theme=dark" height="42" alt="Prometheus" title="Prometheus" /> <img src="https://skillicons.dev/icons?i=grafana&theme=dark" height="42" alt="Grafana" title="Grafana" /> <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="42" alt="Linux" title="Linux" /> |
 | **Store, ship, sketch** | **Deploy, observe, repeat** |
 
 </div>
