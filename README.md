@@ -36,11 +36,11 @@
 
 <div align="center">
 
-| CURRENTLY IN MY LAB | CURIOSITY QUEUE | ALWAYS UP FOR |
+| CURRENTLY BUILDING / EXPLORING | CURIOSITY QUEUE | ALWAYS UP FOR |
 |:---:|:---:|:---:|
-| LedgerGuard 💳 | Go concurrency | Interesting problems |
-| Fraud patterns & SQL | RAG evaluation | Hackathon chaos |
-| Safer software | Supply-chain security | Building with good people |
+| EcoCrisis Command 🌍 | Go concurrency | Interesting problems |
+| Frontend & Kanban workflows | Algorithms & problem solving | Hackathon chaos |
+| Safer software | AI-assisted systems | Building with good people |
 
 </div>
 
@@ -49,7 +49,7 @@
 </p>
 
 <h2 align="center">✦ THINGS THAT ESCAPED MY NOTEBOOK ✦</h2>
-<p align="center"><i>Six experiments, six rabbit holes, plenty of late-night commits.</i></p>
+<p align="center"><i>A few projects, a few rabbit holes, plenty of late-night commits.</i></p>
 
 <table>
 <tr>
