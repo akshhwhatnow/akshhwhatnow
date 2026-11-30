@@ -168,7 +168,9 @@
 <p align="center"><i>A little motion for all the little things that get shipped.</i></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/animated-commit-trail.svg" width="100%" alt="Animated neon commit trail" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/animated-commit-trail.svg?plain=1" title="View the SVG source code">
+    <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/animated-commit-trail.svg" width="100%" alt="Animated neon commit trail — click to view its SVG source code" />
+  </a>
 </p>
 
 <div align="center">
