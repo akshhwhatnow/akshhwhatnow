@@ -196,6 +196,8 @@
 
 **THE CONTRIBUTION CREATURE**
 <br/>
+<img src="https://img.shields.io/badge/TOTAL_CONTRIBUTIONS-69-a855f7?style=for-the-badge&labelColor=0d1117" alt="69 total contributions" />
+<br/><br/>
 <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
 
 </div>
