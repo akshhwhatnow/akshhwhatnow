@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://github.com/akshhwhatnow/akshhwhatnow/tree/main/portfolio" title="Open the complete portfolio source code">
-    <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/portfolio-reference-banner.svg" width="100%" alt="Akshara — open portfolio source code" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/portfolio-reference-banner.svg?plain=1" title="View banner SVG source code">
+    <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/portfolio-reference-banner.svg" width="100%" alt="Akshara — click to view banner SVG source code" />
   </a>
 </p>
 
@@ -8,14 +8,14 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=700&color=E879F9&center=true&vCenter=true&width=820&lines=I+build+things+that+think%2C+protect+%26+scale.;Security+%C3%97+systems+%C3%97+AI.;Curiosity+is+the+most+important+dependency.)](https://git.io/typing-svg)
 
-<img src="https://komarev.com/ghpvc/?username=akshhwhatnow&label=CURIOUS+VISITORS&color=a855f7&style=for-the-badge&labelColor=0d1117" />
+<a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/README.md?plain=1" title="View the visitor counter embed code"><img src="https://komarev.com/ghpvc/?username=akshhwhatnow&label=CURIOUS+VISITORS&color=a855f7&style=for-the-badge&labelColor=0d1117" /></a>
 <a href="https://github.com/akshhwhatnow?tab=followers" title="See everyone who follows me"><img src="https://img.shields.io/github/followers/akshhwhatnow?style=for-the-badge&color=ec4899&labelColor=0d1117&logo=github&label=BUILDER+SQUAD" /></a>
 <img src="https://img.shields.io/badge/TRANSMITTING_FROM-BENGALURU%2C_IN-22d3ee?style=for-the-badge&labelColor=0d1117" />
 
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/neon-motion-divider.svg?plain=1" title="View neon divider SVG source"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider — click to view SVG source" /></a>
 </p>
 
 <h2 align="center">✦ A LITTLE ABOUT THE HUMAN BEHIND THE COMMITS ✦</h2>
@@ -45,7 +45,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/neon-motion-divider.svg?plain=1" title="View neon divider SVG source"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider — click to view SVG source" /></a>
 </p>
 
 <h2 align="center">✦ THINGS THAT ESCAPED MY NOTEBOOK ✦</h2>
@@ -86,7 +86,7 @@
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/neon-motion-divider.svg?plain=1" title="View neon divider SVG source"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider — click to view SVG source" /></a>
 </p>
 
 <h2 align="center">✦ THE HACKATHON MULTIVERSE ✦</h2>
@@ -104,7 +104,7 @@
 | 🎬 | **Intercollegiate IT Fest 2023** — 🥈 2nd place, Short Film Making |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/neon-motion-divider.svg?plain=1" title="View neon divider SVG source"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider — click to view SVG source" /></a>
 </p>
 
 <h2 align="center">✦ THE INVENTORY SCREEN ✦</h2>
@@ -135,7 +135,7 @@
 <p align="center"><i>Current side quest: making Go concurrency and RAG evaluation behave. No promises.</i></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/neon-motion-divider.svg?plain=1" title="View neon divider SVG source"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider — click to view SVG source" /></a>
 </p>
 
 <h2 align="center">✦ KNOWLEDGE PICKED UP ALONG THE WAY ✦</h2>
@@ -161,7 +161,7 @@
 </details>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/neon-motion-divider.svg?plain=1" title="View neon divider SVG source"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider — click to view SVG source" /></a>
 </p>
 
 <h2 align="center">✦ THE COMMIT TRAIL ✦</h2>
@@ -177,12 +177,12 @@
 
 **THE CONTRIBUTION CREATURE**
 <br/>
-<img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+<a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/.github/workflows/snake.yml?plain=1" title="View the workflow code that generates the contribution snake"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake — click to view its generator workflow" /></a>
 
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/neon-motion-divider.svg?plain=1" title="View neon divider SVG source"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/neon-motion-divider.svg" width="100%" alt="Animated neon divider — click to view SVG source" /></a>
 </p>
 
 <h2 align="center">✦ WHEN I'M NOT STARING AT A TERMINAL ✦</h2>
@@ -213,7 +213,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/nonchalant-footer.svg" width="100%" alt="Animated nonchalant portfolio sign-off" />
+  <a href="https://github.com/akshhwhatnow/akshhwhatnow/blob/main/assets/nonchalant-footer.svg?plain=1" title="View footer SVG source code"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/nonchalant-footer.svg" width="100%" alt="Animated nonchalant portfolio sign-off — click to view SVG source" /></a>
 </p>
 
 <p align="center"><sub>made with curiosity, questionable sleep hours & an unreasonable number of tabs open.</sub></p>
