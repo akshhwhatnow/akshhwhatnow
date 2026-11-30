@@ -2,8 +2,6 @@
   <a href="https://github.com/akshhwhatnow/akshhwhatnow/tree/main/portfolio" title="Open the complete portfolio source code">
     <img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/portfolio-reference-banner.svg" width="100%" alt="Akshara — open portfolio source code" />
   </a>
-  <br/>
-  <a href="https://github.com/akshhwhatnow/akshhwhatnow/tree/main/portfolio">↗ VIEW THE COMPLETE PORTFOLIO CODE (HTML · CSS · JAVASCRIPT)</a>
 </p>
 
 <div align="center">
