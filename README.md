@@ -51,6 +51,54 @@
 <h2 align="center">✦ THINGS THAT ESCAPED MY NOTEBOOK ✦</h2>
 <p align="center"><i>A few projects, a few rabbit holes, plenty of late-night commits.</i></p>
 
+<h3 align="center">✦ PROJECTS IN THE WORKS ✦</h3>
+<p align="center"><i>The bigger builds — source and full details will be added as they are uploaded.</i></p>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+  <h3>LedgerGuard / Ledger AI 💳</h3>
+  <b>FinTech · AI</b>
+  <p>Project showcase reserved for the LedgerGuard build. Full description, tech stack and source link coming with the upload.</p>
+  <sub>PROJECT DETAILS COMING SOON</sub>
+</td>
+<td width="33%" valign="top">
+  <h3>DepGuard 📦</h3>
+  <b>Developer security</b>
+  <p>Project showcase reserved for DepGuard. Full description, tech stack and source link coming with the upload.</p>
+  <sub>PROJECT DETAILS COMING SOON</sub>
+</td>
+<td width="33%" valign="top">
+  <h3>VaultRAG 🔐</h3>
+  <b>AI · Retrieval</b>
+  <p>Project showcase reserved for VaultRAG. Full description, tech stack and source link coming with the upload.</p>
+  <sub>PROJECT DETAILS COMING SOON</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+  <h3>Orchestrix ⚙️</h3>
+  <b>Systems · Automation</b>
+  <p>Project showcase reserved for Orchestrix. Full description, tech stack and source link coming with the upload.</p>
+  <sub>PROJECT DETAILS COMING SOON</sub>
+</td>
+<td width="33%" valign="top">
+  <h3>Tarpit 🍯</h3>
+  <b>Cybersecurity</b>
+  <p>Project showcase reserved for Tarpit. Full description, tech stack and source link coming with the upload.</p>
+  <sub>PROJECT DETAILS COMING SOON</sub>
+</td>
+<td width="33%" valign="top">
+  <h3>Budget Tracker 💰</h3>
+  <b>Web · Personal finance</b>
+  <p>Project showcase reserved for Budget Tracker. Full description, tech stack and source link coming with the upload.</p>
+  <sub>PROJECT DETAILS COMING SOON</sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><i>↓ More projects and completed experiments ↓</i></p>
+
 <table>
 <tr>
 <td width="50%" valign="top">
