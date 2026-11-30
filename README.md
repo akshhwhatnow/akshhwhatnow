@@ -54,56 +54,33 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/akshhwhatnow/LedgerGuard"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/ledgerguard-cover.svg" width="100%" alt="LedgerGuard project artwork" /></a>
-  <h3>01 / LedgerGuard 💳</h3>
-  <b>Money moves. Fraud leaves footprints.</b>
-  <p>A payment ledger with double-entry transactions, reconciliation and SQL-powered fraud-ring detection.</p>
-  <sub>PYTHON · POSTGRESQL · REACT</sub><br/>
-  <a href="https://github.com/akshhwhatnow/LedgerGuard">↗ ENTER THE REPO</a>
+  <h3>01 / EcoCrisis Command 🌍</h3>
+  <b>Coordinating response when disasters overlap.</b>
+  <p>A human-in-the-loop multi-agent decision-support platform for compound disaster response, agriculture and wildlife protection.</p>
+  <sub>REACT · TYPESCRIPT · NODE.JS · POSTGRESQL · GIS</sub><br/>
+  <a href="https://github.com/akshhwhatnow/EcoCrisis-Command">↗ ENTER THE REPO</a>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/akshhwhatnow/DepGuard"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/depguard-cover.svg" width="100%" alt="DepGuard project artwork" /></a>
-  <h3>02 / DepGuard 📦</h3>
-  <b>Your dependencies need a bouncer.</b>
-  <p>Scans GitHub repositories for vulnerable or suspicious packages and suggests automated fixes.</p>
-  <sub>PYTHON · FASTAPI · REACT</sub><br/>
-  <a href="https://github.com/akshhwhatnow/DepGuard">↗ ENTER THE REPO</a>
+  <h3>02 / Shiptivitas 📦</h3>
+  <b>A frontend Kanban board for shipping requests.</b>
+  <p>A productivity-tool frontend exercise with backlog, in-progress and complete lanes, including drag-and-drop task movement.</p>
+  <sub>REACT · JAVASCRIPT · DRAGULA</sub><br/>
+  <a href="https://github.com/akshhwhatnow/shiptivitas-1">↗ ENTER THE REPO</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/akshhwhatnow/VaultRAG"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/vaultrag-cover.svg" width="100%" alt="VaultRAG project artwork" /></a>
-  <h3>03 / VaultRAG 🔐</h3>
-  <b>AI search. Receipts included.</b>
-  <p>Permission-aware document retrieval with hybrid search and answers backed by citations.</p>
-  <sub>PYTHON · FASTAPI · POSTGRESQL · NEXT.JS</sub><br/>
-  <a href="https://github.com/akshhwhatnow/VaultRAG">↗ ENTER THE REPO</a>
+  <h3>03 / LeetCode Solutions 🧩</h3>
+  <b>One problem, one solution, one commit at a time.</b>
+  <p>A growing, number-organised collection of coding challenge solutions.</p>
+  <sub>JAVA · DATA STRUCTURES · ALGORITHMS</sub><br/>
+  <a href="https://github.com/akshhwhatnow/Leetcode-solutions">↗ ENTER THE REPO</a>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/akshhwhatnow/Orchestrix"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/orchestrix-cover.svg" width="100%" alt="Orchestrix project artwork" /></a>
-  <h3>04 / Orchestrix ⚙️</h3>
-  <b>Make distributed work feel less chaotic.</b>
-  <p>A Go-based workflow engine with scheduling, automatic retries and job tracking.</p>
-  <sub>GO · POSTGRESQL · REACT</sub><br/>
-  <a href="https://github.com/akshhwhatnow/Orchestrix">↗ ENTER THE REPO</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/akshhwhatnow/Tarpit"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/tarpit-cover.svg" width="100%" alt="Tarpit project artwork" /></a>
-  <h3>05 / Tarpit 🍯</h3>
-  <b>Let the suspicious visitors tell on themselves.</b>
-  <p>A honeypot that captures suspicious network activity, analyses attacker behaviour with ML and visualises threats.</p>
-  <sub>PYTHON · POSTGRESQL · REACT · ML</sub><br/>
-  <a href="https://github.com/akshhwhatnow/Tarpit">↗ ENTER THE REPO</a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/akshhwhatnow/budget-tracker"><img src="https://raw.githubusercontent.com/akshhwhatnow/akshhwhatnow/main/assets/budget-tracker-cover.svg" width="100%" alt="Budget Tracker project artwork" /></a>
-  <h3>06 / Budget Tracker 💰</h3>
-  <b>My first little corner of the interface universe.</b>
-  <p>Real-time income and expense tracking, prototyped in Figma before a line of code.</p>
-  <sub>HTML · CSS · JAVASCRIPT · FIGMA</sub><br/>
-  <a href="https://github.com/akshhwhatnow/budget-tracker">↗ ENTER THE REPO</a>
+  <h3>04 / More experiments</h3>
+  <b>Still building.</b>
+  <p>New projects will appear here as their repositories become public.</p>
+  <a href="https://github.com/akshhwhatnow?tab=repositories">↗ BROWSE ALL REPOSITORIES</a>
 </td>
 </tr>
 </table>
