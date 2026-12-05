@@ -16,7 +16,7 @@
  <path d="M78 302 H610" stroke="url(#line)" stroke-width="3" stroke-linecap="round">
   <animate attributeName="d" values="M78 302 H470;M78 302 H610;M78 302 H470" dur="6s" repeatCount="indefinite"/>
  </path>
- <text x="78" y="348" font-size="19" fill="#aab5b5" font-weight="700" letter-spacing=".65">FULL-STACK DEVELOPER  /  CYBERSECURITY  /  AI ENGINEER</text>
+ <text x="78" y="348" font-size="19" fill="#aab5b5" font-weight="700" letter-spacing=".65">FULL-STACK DEVELOPER  /  CYBERSECURITY ANALYST /  AI ENGINEER</text>
  <text x="78" y="386" font-size="18" fill="#899598" font-style="italic">quietly building things. occasionally breaking them first.</text>
 </g>
 <!-- robot based on the actual portfolio illustration -->
